@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-11-28T07:59:37.669Z",
+  "updatedAt": "2026-11-28T20:16:16.810Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "ivYM09WUzVE",
+          "title": "The Father Showed Up   December Series Trailer",
+          "published": "2026-11-28T17:52:35+00:00"
+        },
         {
           "id": "xLQGYitnWr0",
           "title": "Why Complaining and Pity Parties Keep You Stuck",
@@ -28,11 +33,6 @@
           "id": "QuCNcWb0Gp4",
           "title": "You ever given?",
           "published": "2026-11-25T05:00:32+00:00"
-        },
-        {
-          "id": "rJQ8ZYdhF3M",
-          "title": "Ever Heard Of Resurrection? (It's Not What You Think)",
-          "published": "2026-11-24T17:00:39+00:00"
         }
       ]
     },
