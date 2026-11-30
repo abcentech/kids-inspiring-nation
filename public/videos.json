@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-11-29T20:39:53.235Z",
+  "updatedAt": "2026-11-30T08:38:53.529Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "igTxn4TtL6c",
+          "title": "Waiting Can Be Frustrating",
+          "published": "2026-11-30T05:00:18+00:00"
+        },
         {
           "id": "ivYM09WUzVE",
           "title": "The Father Showed Up | December Series Trailer",
@@ -28,11 +33,6 @@
           "id": "FDVV8sEdhCw",
           "title": "Exsisting or Living?",
           "published": "2026-11-26T05:00:20+00:00"
-        },
-        {
-          "id": "QuCNcWb0Gp4",
-          "title": "You ever given?",
-          "published": "2026-11-25T05:00:32+00:00"
         }
       ]
     },
