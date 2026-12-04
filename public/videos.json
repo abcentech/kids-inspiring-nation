@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-04T08:00:55.098Z",
+  "updatedAt": "2026-12-04T20:58:02.634Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "IKrtqK026OU",
+          "title": "Came For The Wrong Reason? | Dec 5 Trailer",
+          "published": "2026-12-04T18:00:24+00:00"
+        },
+        {
+          "id": "IJXpusxpCs4",
+          "title": "When “Father” Is A Hard Word To Say",
+          "published": "2026-12-04T17:00:34+00:00"
+        },
+        {
+          "id": "UFE38ZRcUj8",
+          "title": "Fathers: become a son first.",
+          "published": "2026-12-04T14:00:36+00:00"
+        },
+        {
+          "id": "lzzYB1KO1GQ",
+          "title": "When “Father” is a hard word.",
+          "published": "2026-12-04T10:00:26+00:00"
+        },
         {
           "id": "Hh-ps3KOQG8",
           "title": "Why God lets you call Him “Father”",
@@ -13,26 +33,6 @@
           "id": "fXKPxAmDYkM",
           "title": "Everyone Says Isn’t The Truth",
           "published": "2026-12-04T05:00:35+00:00"
-        },
-        {
-          "id": "-_4DuyPDMIw",
-          "title": "When “Father” Is A Hard Word | To Say December 4 Trailer",
-          "published": "2026-12-03T18:00:34+00:00"
-        },
-        {
-          "id": "8VJP_q15z4s",
-          "title": "He Counted Them: For Every Child Who Lost Years",
-          "published": "2026-12-03T17:00:06+00:00"
-        },
-        {
-          "id": "TGu5Oip-cNU",
-          "title": "Fathers: how many years?",
-          "published": "2026-12-03T14:00:11+00:00"
-        },
-        {
-          "id": "aFlPmb2pkLE",
-          "title": "God counts the years too.",
-          "published": "2026-12-03T10:00:30+00:00"
         }
       ]
     },
