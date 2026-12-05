@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-04T20:58:02.634Z",
+  "updatedAt": "2026-12-05T07:59:21.235Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "y9KmDEKGm4k",
+          "title": "My Father in heaven gives good gifts.",
+          "published": "2026-12-05T06:00:32+00:00"
+        },
         {
           "id": "IKrtqK026OU",
           "title": "Came For The Wrong Reason? | Dec 5 Trailer",
@@ -28,11 +33,6 @@
           "id": "Hh-ps3KOQG8",
           "title": "Why God lets you call Him “Father”",
           "published": "2026-12-04T06:00:37+00:00"
-        },
-        {
-          "id": "fXKPxAmDYkM",
-          "title": "Everyone Says Isn’t The Truth",
-          "published": "2026-12-04T05:00:35+00:00"
         }
       ]
     },
