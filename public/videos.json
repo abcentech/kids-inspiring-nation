@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-05T20:40:00.577Z",
+  "updatedAt": "2026-12-06T07:46:01.132Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "XNoynWURcK4",
+          "title": "His mercies are new every morning.",
+          "published": "2026-12-06T06:00:15+00:00"
+        },
         {
           "id": "sjXPGY4r7hk",
           "title": "Just one more game\"… 3 hours later 🎮💀",
@@ -28,11 +33,6 @@
           "id": "IKrtqK026OU",
           "title": "Came For The Wrong Reason? | Dec 5 Trailer",
           "published": "2026-12-04T18:00:24+00:00"
-        },
-        {
-          "id": "IJXpusxpCs4",
-          "title": "When “Father” Is A Hard Word To Say",
-          "published": "2026-12-04T17:00:34+00:00"
         }
       ]
     },
