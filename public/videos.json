@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-06T20:40:55.565Z",
+  "updatedAt": "2026-12-07T08:30:22.191Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "DZoC03yat0w",
+          "title": "Jesus is praying for you right now.",
+          "published": "2026-12-07T06:00:35+00:00"
+        },
         {
           "id": "rwFMNs8grjM",
           "title": "You Don't Need Perfect Words To Pray. l December 7 Trailer",
@@ -28,11 +33,6 @@
           "id": "sjXPGY4r7hk",
           "title": "Just one more game\"… 3 hours later 🎮💀",
           "published": "2026-12-05T16:16:19+00:00"
-        },
-        {
-          "id": "soKwiARkh5I",
-          "title": "Fathers: give ordinary gifts.",
-          "published": "2026-12-05T14:00:07+00:00"
         }
       ]
     },
