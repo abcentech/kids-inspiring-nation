@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-09T11:38:55.463Z",
+  "updatedAt": "2026-12-10T03:17:43.001Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "PibrPcTiGs0",
+          "title": "When Nobody Comes For You",
+          "published": "2026-12-09T17:00:25+00:00"
+        },
+        {
+          "id": "peWuM3BhCxU",
+          "title": "Fathers: it can stop with you.",
+          "published": "2026-12-09T14:00:17+00:00"
+        },
         {
           "id": "UfvKaqxQ11s",
           "title": "He didn't send a letter. He came Himself.",
@@ -23,16 +33,6 @@
           "id": "88Xy3HAbf5g",
           "title": "Fathers: stop pretending",
           "published": "2026-12-08T15:53:57+00:00"
-        },
-        {
-          "id": "0GUemIGQbRw",
-          "title": "A good name beats a big story.",
-          "published": "2026-12-08T06:00:06+00:00"
-        },
-        {
-          "id": "xw-V8WUTHb4",
-          "title": "You Don't Need Perfect Words To Pray",
-          "published": "2026-12-07T17:00:26+00:00"
         }
       ]
     },
