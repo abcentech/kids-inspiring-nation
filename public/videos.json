@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-10T03:17:43.001Z",
+  "updatedAt": "2026-12-10T23:01:36.878Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
         {
+          "id": "xQOFkjUFMZk",
+          "title": "\"Then Come and Catch Me Lying\" | EIGHT O'CLOCK Official Trailer",
+          "published": "2026-12-10T18:55:37+00:00"
+        },
+        {
+          "id": "MuX69wsUJlo",
+          "title": "You Are Not The Errors Of Your Father",
+          "published": "2026-12-10T17:00:22+00:00"
+        },
+        {
+          "id": "WLrapEMWdCs",
+          "title": "Fathers, you can change your father.",
+          "published": "2026-12-10T14:57:57+00:00"
+        },
+        {
+          "id": "n8DyrZ1Xj4o",
+          "title": "You don't have to become him.",
+          "published": "2026-12-10T11:51:22+00:00"
+        },
+        {
+          "id": "Z0GX72fveco",
+          "title": "The old way won't get the last word.",
+          "published": "2026-12-10T06:00:03+00:00"
+        },
+        {
           "id": "PibrPcTiGs0",
           "title": "When Nobody Comes For You",
           "published": "2026-12-09T17:00:25+00:00"
-        },
-        {
-          "id": "peWuM3BhCxU",
-          "title": "Fathers: it can stop with you.",
-          "published": "2026-12-09T14:00:17+00:00"
-        },
-        {
-          "id": "UfvKaqxQ11s",
-          "title": "He didn't send a letter. He came Himself.",
-          "published": "2026-12-09T10:00:12+00:00"
-        },
-        {
-          "id": "Mtx6YNx8B3k",
-          "title": "You are not the child nobody came for.",
-          "published": "2026-12-09T06:00:05+00:00"
-        },
-        {
-          "id": "HaGgmeHcSjw",
-          "title": "A Good Name Is Better Than A Big Story.",
-          "published": "2026-12-08T18:59:53+00:00"
-        },
-        {
-          "id": "88Xy3HAbf5g",
-          "title": "Fathers: stop pretending",
-          "published": "2026-12-08T15:53:57+00:00"
         }
       ]
     },
