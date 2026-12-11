@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-10T23:01:36.878Z",
+  "updatedAt": "2026-12-11T15:20:30.303Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "TTmXreD7usI",
+          "title": "Father, what hour does your hand itch?",
+          "published": "2026-12-11T14:00:17+00:00"
+        },
+        {
+          "id": "fF1zOgysZBo",
+          "title": "🔥 Shirt Drop ! 🔥",
+          "published": "2026-12-11T13:10:39+00:00"
+        },
+        {
+          "id": "CDmzxGQo4GU",
+          "title": "God gives your hands a new job.",
+          "published": "2026-12-11T09:11:41+00:00"
+        },
         {
           "id": "xQOFkjUFMZk",
           "title": "\"Then Come and Catch Me Lying\" | EIGHT O'CLOCK Official Trailer",
@@ -18,21 +33,6 @@
           "id": "WLrapEMWdCs",
           "title": "Fathers, you can change your father.",
           "published": "2026-12-10T14:57:57+00:00"
-        },
-        {
-          "id": "n8DyrZ1Xj4o",
-          "title": "You don't have to become him.",
-          "published": "2026-12-10T11:51:22+00:00"
-        },
-        {
-          "id": "Z0GX72fveco",
-          "title": "The old way won't get the last word.",
-          "published": "2026-12-10T06:00:03+00:00"
-        },
-        {
-          "id": "PibrPcTiGs0",
-          "title": "When Nobody Comes For You",
-          "published": "2026-12-09T17:00:25+00:00"
         }
       ]
     },
