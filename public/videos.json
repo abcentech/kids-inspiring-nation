@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-11T15:20:30.303Z",
+  "updatedAt": "2026-12-12T09:43:33.643Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "pg2Mm4qVnwk",
+          "title": "Before you made anything right, He loved you.",
+          "published": "2026-12-12T06:00:01+00:00"
+        },
+        {
+          "id": "DIHcm5minFw",
+          "title": "No Father? You Do Now. | EIGHT O'CLOCK (Christmas Film Trailer)",
+          "published": "2026-12-11T18:55:31+00:00"
+        },
+        {
+          "id": "ABUXCTla-zE",
+          "title": "An Itching Hand Can Be a Serving Hand",
+          "published": "2026-12-11T17:00:10+00:00"
+        },
         {
           "id": "TTmXreD7usI",
           "title": "Father, what hour does your hand itch?",
@@ -18,21 +33,6 @@
           "id": "CDmzxGQo4GU",
           "title": "God gives your hands a new job.",
           "published": "2026-12-11T09:11:41+00:00"
-        },
-        {
-          "id": "xQOFkjUFMZk",
-          "title": "\"Then Come and Catch Me Lying\" | EIGHT O'CLOCK Official Trailer",
-          "published": "2026-12-10T18:55:37+00:00"
-        },
-        {
-          "id": "MuX69wsUJlo",
-          "title": "You Are Not The Errors Of Your Father",
-          "published": "2026-12-10T17:00:22+00:00"
-        },
-        {
-          "id": "WLrapEMWdCs",
-          "title": "Fathers, you can change your father.",
-          "published": "2026-12-10T14:57:57+00:00"
         }
       ]
     },
