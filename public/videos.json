@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-13T04:37:59.469Z",
+  "updatedAt": "2026-12-13T21:53:41.564Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "d1bKCs4Xqpc",
+          "title": "When the World Calls You Names, Your Father Knows",
+          "published": "2026-12-13T17:00:08+00:00"
+        },
+        {
+          "id": "5911tNk21hM",
+          "title": "A prayer for every child called a name.",
+          "published": "2026-12-13T14:00:32+00:00"
+        },
+        {
+          "id": "KmOHaJSvyjs",
+          "title": "A red number is not your name.",
+          "published": "2026-12-13T10:00:33+00:00"
+        },
+        {
+          "id": "hcu-uw1bq98",
+          "title": "God calls us His children.",
+          "published": "2026-12-13T06:00:38+00:00"
+        },
         {
           "id": "tmjrTWELVe0",
           "title": "He Stole From Him. He Signed for Him Anyway. | EIGHT O'CLOCK Trailer",
@@ -13,26 +33,6 @@
           "id": "W53TvbxFCOE",
           "title": "Fathers: You Can't Buy Your Way Back With a Christmas Present",
           "published": "2026-12-12T17:00:38+00:00"
-        },
-        {
-          "id": "ll7QwlIXmJY",
-          "title": "She promised God the first 5 minutes of her morning 📱☀️",
-          "published": "2026-12-12T16:00:26+00:00"
-        },
-        {
-          "id": "qEm4eG_Xnz0",
-          "title": "A prayer for every child who has run away.",
-          "published": "2026-12-12T14:00:14+00:00"
-        },
-        {
-          "id": "D2WltmsSX2c",
-          "title": "You can't buy your way back.",
-          "published": "2026-12-12T10:00:06+00:00"
-        },
-        {
-          "id": "pg2Mm4qVnwk",
-          "title": "Before you made anything right, He loved you.",
-          "published": "2026-12-12T06:00:01+00:00"
         }
       ]
     },
