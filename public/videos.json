@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-13T21:53:41.564Z",
+  "updatedAt": "2026-12-14T14:26:38.470Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "XYUMILYGNMM",
+          "title": "A prayer for every father who hurts.",
+          "published": "2026-12-14T14:00:16+00:00"
+        },
+        {
+          "id": "HSf4LmrIP1g",
+          "title": "A scar means you were healed.",
+          "published": "2026-12-14T10:00:14+00:00"
+        },
+        {
+          "id": "Et8F_pEsYU8",
+          "title": "By His stripes we are healed.",
+          "published": "2026-12-14T06:00:07+00:00"
+        },
         {
           "id": "d1bKCs4Xqpc",
           "title": "When the World Calls You Names, Your Father Knows",
@@ -18,21 +33,6 @@
           "id": "KmOHaJSvyjs",
           "title": "A red number is not your name.",
           "published": "2026-12-13T10:00:33+00:00"
-        },
-        {
-          "id": "hcu-uw1bq98",
-          "title": "God calls us His children.",
-          "published": "2026-12-13T06:00:38+00:00"
-        },
-        {
-          "id": "tmjrTWELVe0",
-          "title": "He Stole From Him. He Signed for Him Anyway. | EIGHT O'CLOCK Trailer",
-          "published": "2026-12-12T18:55:38+00:00"
-        },
-        {
-          "id": "W53TvbxFCOE",
-          "title": "Fathers: You Can't Buy Your Way Back With a Christmas Present",
-          "published": "2026-12-12T17:00:38+00:00"
         }
       ]
     },
