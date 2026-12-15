@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-14T14:26:38.470Z",
+  "updatedAt": "2026-12-15T14:07:16.479Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "9-RfWIRd7VA",
+          "title": "He came to where you are lying.",
+          "published": "2026-12-15T10:00:19+00:00"
+        },
+        {
+          "id": "7O7xThfYBpY",
+          "title": "Do you want to be made whole?",
+          "published": "2026-12-15T06:00:38+00:00"
+        },
+        {
+          "id": "jNRoKbCvEnQ",
+          "title": "7 Years Late: The Watch Only Kept Him 5 Years Old | EIGHT O'CLOCK",
+          "published": "2026-12-14T18:55:12+00:00"
+        },
+        {
+          "id": "0mfgyES8D8I",
+          "title": "God Is Not Ashamed Of Your Scars",
+          "published": "2026-12-14T17:00:13+00:00"
+        },
         {
           "id": "XYUMILYGNMM",
           "title": "A prayer for every father who hurts.",
@@ -13,26 +33,6 @@
           "id": "HSf4LmrIP1g",
           "title": "A scar means you were healed.",
           "published": "2026-12-14T10:00:14+00:00"
-        },
-        {
-          "id": "Et8F_pEsYU8",
-          "title": "By His stripes we are healed.",
-          "published": "2026-12-14T06:00:07+00:00"
-        },
-        {
-          "id": "d1bKCs4Xqpc",
-          "title": "When the World Calls You Names, Your Father Knows",
-          "published": "2026-12-13T17:00:08+00:00"
-        },
-        {
-          "id": "5911tNk21hM",
-          "title": "A prayer for every child called a name.",
-          "published": "2026-12-13T14:00:32+00:00"
-        },
-        {
-          "id": "KmOHaJSvyjs",
-          "title": "A red number is not your name.",
-          "published": "2026-12-13T10:00:33+00:00"
         }
       ]
     },
