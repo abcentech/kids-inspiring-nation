@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-15T14:07:16.479Z",
+  "updatedAt": "2026-12-16T08:40:38.880Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "2ZrvyxWPeBM",
+          "title": "When your heart hurts too much to speak",
+          "published": "2026-12-16T06:00:05+00:00"
+        },
+        {
+          "id": "HmasI7MauNM",
+          "title": "Your Wound Is Not Your Name.",
+          "published": "2026-12-15T17:00:39+00:00"
+        },
+        {
+          "id": "a0uV8l8SYFY",
+          "title": "Fathers, what keeps you lying there?",
+          "published": "2026-12-15T14:00:24+00:00"
+        },
         {
           "id": "9-RfWIRd7VA",
           "title": "He came to where you are lying.",
@@ -18,21 +33,6 @@
           "id": "jNRoKbCvEnQ",
           "title": "7 Years Late: The Watch Only Kept Him 5 Years Old | EIGHT O'CLOCK",
           "published": "2026-12-14T18:55:12+00:00"
-        },
-        {
-          "id": "0mfgyES8D8I",
-          "title": "God Is Not Ashamed Of Your Scars",
-          "published": "2026-12-14T17:00:13+00:00"
-        },
-        {
-          "id": "XYUMILYGNMM",
-          "title": "A prayer for every father who hurts.",
-          "published": "2026-12-14T14:00:16+00:00"
-        },
-        {
-          "id": "HSf4LmrIP1g",
-          "title": "A scar means you were healed.",
-          "published": "2026-12-14T10:00:14+00:00"
         }
       ]
     },
