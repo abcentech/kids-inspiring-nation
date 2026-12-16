@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-16T08:40:38.880Z",
+  "updatedAt": "2026-12-16T21:12:23.850Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "F9dzTLaF8bk",
+          "title": "That Is Christmas: The Father Showed Up | EIGHT O'CLOCK Official Trailer",
+          "published": "2026-12-16T18:55:20+00:00"
+        },
+        {
+          "id": "gJ-7Pzi8k3s",
+          "title": "You Are Not Invisible To God",
+          "published": "2026-12-16T17:00:02+00:00"
+        },
+        {
+          "id": "FupF3muKSOM",
+          "title": "Fathers, do your know your children as you should?",
+          "published": "2026-12-16T14:00:07+00:00"
+        },
+        {
+          "id": "61nyHRAWQnY",
+          "title": "Your quiet doesn't make you invisible.",
+          "published": "2026-12-16T10:00:16+00:00"
+        },
         {
           "id": "2ZrvyxWPeBM",
           "title": "When your heart hurts too much to speak",
@@ -13,26 +33,6 @@
           "id": "HmasI7MauNM",
           "title": "Your Wound Is Not Your Name.",
           "published": "2026-12-15T17:00:39+00:00"
-        },
-        {
-          "id": "a0uV8l8SYFY",
-          "title": "Fathers, what keeps you lying there?",
-          "published": "2026-12-15T14:00:24+00:00"
-        },
-        {
-          "id": "9-RfWIRd7VA",
-          "title": "He came to where you are lying.",
-          "published": "2026-12-15T10:00:19+00:00"
-        },
-        {
-          "id": "7O7xThfYBpY",
-          "title": "Do you want to be made whole?",
-          "published": "2026-12-15T06:00:38+00:00"
-        },
-        {
-          "id": "jNRoKbCvEnQ",
-          "title": "7 Years Late: The Watch Only Kept Him 5 Years Old | EIGHT O'CLOCK",
-          "published": "2026-12-14T18:55:12+00:00"
         }
       ]
     },
