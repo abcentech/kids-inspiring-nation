@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-18T05:35:10.170Z",
+  "updatedAt": "2026-12-18T12:58:13.315Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "2AIsVDP7bzE",
+          "title": "Fixing home is not your job.",
+          "published": "2026-12-18T10:00:35+00:00"
+        },
+        {
+          "id": "oQu5pg8jAYQ",
+          "title": "Where can you go that God is not?",
+          "published": "2026-12-18T06:00:02+00:00"
+        },
         {
           "id": "ADb-NrtGB4Y",
           "title": "Fathers Your Chair Should Not Be Empty",
@@ -23,16 +33,6 @@
           "id": "i7uogv-mkvw",
           "title": "He keeps a place for you.",
           "published": "2026-12-17T06:00:25+00:00"
-        },
-        {
-          "id": "F9dzTLaF8bk",
-          "title": "That Is Christmas: The Father Showed Up | EIGHT O'CLOCK Official Trailer",
-          "published": "2026-12-16T18:55:20+00:00"
-        },
-        {
-          "id": "gJ-7Pzi8k3s",
-          "title": "You Are Not Invisible To God",
-          "published": "2026-12-16T17:00:02+00:00"
         }
       ]
     },
