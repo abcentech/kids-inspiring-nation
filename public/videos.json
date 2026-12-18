@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-18T12:58:13.315Z",
+  "updatedAt": "2026-12-18T22:09:02.206Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "a4lXGuGBbSg",
+          "title": "Fixing Home Is Not The Children's Job.",
+          "published": "2026-12-18T17:00:04+00:00"
+        },
+        {
+          "id": "6JAVCZT8RqI",
+          "title": "Fathers, is your plan a way of running?",
+          "published": "2026-12-18T14:00:34+00:00"
+        },
         {
           "id": "2AIsVDP7bzE",
           "title": "Fixing home is not your job.",
@@ -23,16 +33,6 @@
           "id": "hDPIESzJ8FM",
           "title": "Fathers, look up and listen.",
           "published": "2026-12-17T14:00:29+00:00"
-        },
-        {
-          "id": "inOE9Q8BWqQ",
-          "title": "The Father did not stay in His chair.",
-          "published": "2026-12-17T10:00:33+00:00"
-        },
-        {
-          "id": "i7uogv-mkvw",
-          "title": "He keeps a place for you.",
-          "published": "2026-12-17T06:00:25+00:00"
         }
       ]
     },
