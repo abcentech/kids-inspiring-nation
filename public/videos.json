@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-19T12:27:55.352Z",
+  "updatedAt": "2026-12-19T21:27:34.881Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "bNsWNaKxwwc",
+          "title": "You Are Worth Looking For",
+          "published": "2026-12-19T17:00:06+00:00"
+        },
+        {
+          "id": "Im8zAis0a4Q",
+          "title": "Let yourself be found.",
+          "published": "2026-12-19T14:00:02+00:00"
+        },
         {
           "id": "etF9yPBMS2U",
           "title": "You are worth looking for.",
@@ -23,16 +33,6 @@
           "id": "a4lXGuGBbSg",
           "title": "Fixing Home Is Not The Children's Job.",
           "published": "2026-12-18T17:00:04+00:00"
-        },
-        {
-          "id": "6JAVCZT8RqI",
-          "title": "Fathers, is your plan a way of running?",
-          "published": "2026-12-18T14:00:34+00:00"
-        },
-        {
-          "id": "2AIsVDP7bzE",
-          "title": "Fixing home is not your job.",
-          "published": "2026-12-18T10:00:35+00:00"
         }
       ]
     },
