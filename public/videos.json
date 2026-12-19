@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-19T05:25:29.822Z",
+  "updatedAt": "2026-12-19T12:27:55.352Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "etF9yPBMS2U",
+          "title": "You are worth looking for.",
+          "published": "2026-12-19T10:00:04+00:00"
+        },
+        {
+          "id": "nkoVw2Y3T2o",
+          "title": "Zacchaeus didn't clean up first.",
+          "published": "2026-12-19T06:00:13+00:00"
+        },
+        {
+          "id": "psVyTpbdr0E",
+          "title": "POV: you're holding offering money… and you can smell shawarma 🌯💸",
+          "published": "2026-12-19T05:00:25+00:00"
+        },
         {
           "id": "a4lXGuGBbSg",
           "title": "Fixing Home Is Not The Children's Job.",
@@ -18,21 +33,6 @@
           "id": "2AIsVDP7bzE",
           "title": "Fixing home is not your job.",
           "published": "2026-12-18T10:00:35+00:00"
-        },
-        {
-          "id": "oQu5pg8jAYQ",
-          "title": "Where can you go that God is not?",
-          "published": "2026-12-18T06:00:02+00:00"
-        },
-        {
-          "id": "ADb-NrtGB4Y",
-          "title": "Fathers Your Chair Should Not Be Empty",
-          "published": "2026-12-17T17:00:03+00:00"
-        },
-        {
-          "id": "hDPIESzJ8FM",
-          "title": "Fathers, look up and listen.",
-          "published": "2026-12-17T14:00:29+00:00"
         }
       ]
     },
