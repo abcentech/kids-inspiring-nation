@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-20T12:34:17.268Z",
+  "updatedAt": "2026-12-20T21:44:08.106Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "8tpFTAX3fSs",
+          "title": "Who Signed For You?",
+          "published": "2026-12-20T17:00:01+00:00"
+        },
+        {
+          "id": "-zn9F6gXugo",
+          "title": "Fathers: say it without excuses.",
+          "published": "2026-12-20T14:00:23+00:00"
+        },
         {
           "id": "5-BdppQTtdE",
           "title": "An empty line is not your name.",
@@ -23,16 +33,6 @@
           "id": "Im8zAis0a4Q",
           "title": "Let yourself be found.",
           "published": "2026-12-19T14:00:02+00:00"
-        },
-        {
-          "id": "etF9yPBMS2U",
-          "title": "You are worth looking for.",
-          "published": "2026-12-19T10:00:04+00:00"
-        },
-        {
-          "id": "nkoVw2Y3T2o",
-          "title": "Zacchaeus didn't clean up first.",
-          "published": "2026-12-19T06:00:13+00:00"
         }
       ]
     },
