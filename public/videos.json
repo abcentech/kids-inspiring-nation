@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-21T15:43:25.087Z",
+  "updatedAt": "2026-12-22T00:46:15.837Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "vFWmLHQOhyg",
+          "title": "Fathers, If Your Child Tells You, Believe Them.",
+          "published": "2026-12-21T17:00:32+00:00"
+        },
         {
           "id": "nAfs5ggTVp4",
           "title": "It's your fasting day… and someone brought puff-puff 😭🍩",
@@ -28,11 +33,6 @@
           "id": "utUdbbi2kQA",
           "title": "The innocent One signed for you.",
           "published": "2026-12-20T06:00:29+00:00"
-        },
-        {
-          "id": "bNsWNaKxwwc",
-          "title": "You Are Worth Looking For",
-          "published": "2026-12-19T17:00:06+00:00"
         }
       ]
     },
