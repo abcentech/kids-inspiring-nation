@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-22T00:46:15.837Z",
+  "updatedAt": "2026-12-22T14:18:06.237Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "UJZk_iY1odg",
+          "title": "A prayer for every broken family.",
+          "published": "2026-12-22T14:00:30+00:00"
+        },
+        {
+          "id": "CF_ghMgzoVE",
+          "title": "Small pieces are enough.",
+          "published": "2026-12-22T10:00:37+00:00"
+        },
+        {
+          "id": "QYQ7rRR6mV0",
+          "title": "God uses small hands.",
+          "published": "2026-12-22T06:00:20+00:00"
+        },
         {
           "id": "vFWmLHQOhyg",
           "title": "Fathers, If Your Child Tells You, Believe Them.",
@@ -18,21 +33,6 @@
           "id": "8tpFTAX3fSs",
           "title": "Who Signed For You?",
           "published": "2026-12-20T17:00:01+00:00"
-        },
-        {
-          "id": "-zn9F6gXugo",
-          "title": "Fathers: say it without excuses.",
-          "published": "2026-12-20T14:00:23+00:00"
-        },
-        {
-          "id": "5-BdppQTtdE",
-          "title": "An empty line is not your name.",
-          "published": "2026-12-20T10:00:21+00:00"
-        },
-        {
-          "id": "utUdbbi2kQA",
-          "title": "The innocent One signed for you.",
-          "published": "2026-12-20T06:00:29+00:00"
         }
       ]
     },
