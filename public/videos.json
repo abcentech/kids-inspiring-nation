@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-23T06:12:54.520Z",
+  "updatedAt": "2026-12-23T14:00:30.087Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "pAhv_4bNUqg",
+          "title": "A prayer for every child who stopped waiting.",
+          "published": "2026-12-23T14:00:06+00:00"
+        },
+        {
+          "id": "trkO-8xZ83U",
+          "title": "You can stop watching the door.",
+          "published": "2026-12-23T10:00:27+00:00"
+        },
+        {
+          "id": "7O8E46M9Ag4",
+          "title": "Show us the Father.",
+          "published": "2026-12-23T06:00:00+00:00"
+        },
         {
           "id": "93B4VDV_cfg",
           "title": "Fathers, A Gift Cannot Rebuild Years. Show Up.",
@@ -18,21 +33,6 @@
           "id": "CF_ghMgzoVE",
           "title": "Small pieces are enough.",
           "published": "2026-12-22T10:00:37+00:00"
-        },
-        {
-          "id": "QYQ7rRR6mV0",
-          "title": "God uses small hands.",
-          "published": "2026-12-22T06:00:20+00:00"
-        },
-        {
-          "id": "vFWmLHQOhyg",
-          "title": "Fathers, If Your Child Tells You, Believe Them.",
-          "published": "2026-12-21T17:00:32+00:00"
-        },
-        {
-          "id": "nAfs5ggTVp4",
-          "title": "It's your fasting day… and someone brought puff-puff 😭🍩",
-          "published": "2026-12-21T05:00:33+00:00"
         }
       ]
     },
