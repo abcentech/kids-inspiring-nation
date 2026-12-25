@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-25T06:22:54.584Z",
+  "updatedAt": "2026-12-25T18:48:16.103Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "CNNawsLiZIY",
+          "title": "Who Calls A Baby Father? | A Christmas Devotional",
+          "published": "2026-12-25T17:00:29+00:00"
+        },
+        {
+          "id": "WTU7hNfRFNw",
+          "title": "A Christmas prayer for every table.",
+          "published": "2026-12-25T14:00:18+00:00"
+        },
+        {
+          "id": "Itw9XZQDIuI",
+          "title": "The first gift was a Son.",
+          "published": "2026-12-25T06:00:19+00:00"
+        },
         {
           "id": "zAwpyX2wIM0",
           "title": "God Is Not Waiting At The Gate. He Runs.",
@@ -18,21 +33,6 @@
           "id": "17lDqR6eSwk",
           "title": "You choose what is safe.",
           "published": "2026-12-24T10:00:05+00:00"
-        },
-        {
-          "id": "jCK5e3kn8Jk",
-          "title": "The Father who runs to meet us.",
-          "published": "2026-12-24T06:00:34+00:00"
-        },
-        {
-          "id": "vvR01O8BYkU",
-          "title": "Fathers, Face God Before You Face Your Child",
-          "published": "2026-12-23T17:00:10+00:00"
-        },
-        {
-          "id": "pAhv_4bNUqg",
-          "title": "A prayer for every child who stopped waiting.",
-          "published": "2026-12-23T14:00:06+00:00"
         }
       ]
     },
