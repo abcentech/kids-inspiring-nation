@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-27T13:34:57.856Z",
+  "updatedAt": "2026-12-27T22:25:59.676Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "nFgpXbQRC7o",
+          "title": "Forgiving Is Not Going Back To The Hurt",
+          "published": "2026-12-27T17:00:26+00:00"
+        },
         {
           "id": "U5_kWU9H74c",
           "title": "The 2-Minute Prayer That Changes A Father",
@@ -28,11 +33,6 @@
           "id": "zAwpyX2wIM0",
           "title": "God Is Not Waiting At The Gate. He Runs.",
           "published": "2026-12-24T17:00:03+00:00"
-        },
-        {
-          "id": "QkuBYhU1JEM",
-          "title": "A prayer for every child whose father ran away.",
-          "published": "2026-12-24T14:00:03+00:00"
         }
       ]
     },
