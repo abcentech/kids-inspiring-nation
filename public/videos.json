@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2026-12-28T06:54:05.796Z",
+  "updatedAt": "2026-12-28T22:39:50.862Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "PnjUdCtBAlo",
+          "title": "The Habit Every Present Father Needs",
+          "published": "2026-12-28T17:00:29+00:00"
+        },
         {
           "id": "nFgpXbQRC7o",
           "title": "Forgiving Is Not Going Back To The Hurt",
@@ -28,11 +33,6 @@
           "id": "Itw9XZQDIuI",
           "title": "The first gift was a Son.",
           "published": "2026-12-25T06:00:19+00:00"
-        },
-        {
-          "id": "zAwpyX2wIM0",
-          "title": "God Is Not Waiting At The Gate. He Runs.",
-          "published": "2026-12-24T17:00:03+00:00"
         }
       ]
     },
