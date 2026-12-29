@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-29T07:21:17.320Z",
+  "updatedAt": "2026-12-29T20:06:43.834Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "GSl-6qTq4YA",
+          "title": "God Stepped Into Our Time",
+          "published": "2026-12-29T17:00:18+00:00"
+        },
+        {
+          "id": "gJkbSZhy1TA",
+          "title": "Fathers, can you say sorry with no “but”?",
+          "published": "2026-12-29T14:00:37+00:00"
+        },
+        {
+          "id": "sc7bwuWWLRE",
+          "title": "Your story belongs to you.",
+          "published": "2026-12-29T10:00:31+00:00"
+        },
+        {
+          "id": "sCGdtEflsHY",
+          "title": "God did not stop time.",
+          "published": "2026-12-29T06:00:25+00:00"
+        },
         {
           "id": "PnjUdCtBAlo",
           "title": "The Habit Every Present Father Needs",
@@ -13,26 +33,6 @@
           "id": "nFgpXbQRC7o",
           "title": "Forgiving Is Not Going Back To The Hurt",
           "published": "2026-12-27T17:00:26+00:00"
-        },
-        {
-          "id": "U5_kWU9H74c",
-          "title": "The 2-Minute Prayer That Changes A Father",
-          "published": "2026-12-26T17:00:19+00:00"
-        },
-        {
-          "id": "CNNawsLiZIY",
-          "title": "Who Calls A Baby Father? | A Christmas Devotional",
-          "published": "2026-12-25T17:00:29+00:00"
-        },
-        {
-          "id": "WTU7hNfRFNw",
-          "title": "A Christmas prayer for every table.",
-          "published": "2026-12-25T14:00:18+00:00"
-        },
-        {
-          "id": "Itw9XZQDIuI",
-          "title": "The first gift was a Son.",
-          "published": "2026-12-25T06:00:19+00:00"
         }
       ]
     },
