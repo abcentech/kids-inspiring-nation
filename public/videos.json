@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2027-01-01T07:11:28.313Z",
+  "updatedAt": "2027-01-01T19:59:26.331Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "03GncgJXpPk",
+          "title": "Your Past Does Not Decide Your Future | New Year Devotional",
+          "published": "2027-01-01T05:59:09+00:00"
+        },
         {
           "id": "k_7ysumRcko",
           "title": "✨ THE GROWTH DOESN'T STOP HERE! ✨",
@@ -28,11 +33,6 @@
           "id": "5Qo2qquMF0I",
           "title": "If you have no father, you do now.",
           "published": "2026-12-30T10:00:23+00:00"
-        },
-        {
-          "id": "D1mdL3kmETU",
-          "title": "Do you have the life of the Father?",
-          "published": "2026-12-30T06:00:10+00:00"
         }
       ]
     },
