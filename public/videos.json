@@ -1,9 +1,14 @@
 {
-  "updatedAt": "2027-01-02T06:42:37.227Z",
+  "updatedAt": "2027-01-02T18:32:04.123Z",
   "channels": {
     "kin": {
       "handle": "@KidsInspiringNation",
       "videos": [
+        {
+          "id": "S1P1CwQBYyY",
+          "title": "One Father, Twelve Sons, Different Destinies.",
+          "published": "2027-01-02T17:00:12+00:00"
+        },
         {
           "id": "03GncgJXpPk",
           "title": "Your Past Does Not Decide Your Future | New Year Devotional",
@@ -28,11 +33,6 @@
           "id": "YaNdqOsIDOg",
           "title": "🚨 2027 ALERT! SOMETHING IS CHANGING! 🚨",
           "published": "2026-12-30T13:02:26+00:00"
-        },
-        {
-          "id": "5Qo2qquMF0I",
-          "title": "If you have no father, you do now.",
-          "published": "2026-12-30T10:00:23+00:00"
         }
       ]
     },
